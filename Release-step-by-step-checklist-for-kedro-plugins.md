@@ -8,7 +8,7 @@
 [Kedro-Datasets](https://github.com/kedro-org/kedro-plugins/tree/main/kedro-datasets)
 
 ## New release workflow 🚀 
-
+> NOTE: Currently, the automatic release setup is not configured to deal with the release of multiple plugins at the same time. Please make sure to only release one plugin at a time.
 1. Pick the latest stable commit from main.
 2. Agree on a version number with the team.
 3. Make sure the documentation is not out of date.
